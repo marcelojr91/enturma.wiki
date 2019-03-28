@@ -4,4 +4,4 @@
 ### [Trabalhos / Atividades](https://github.com/marcelojr91/enturma/wiki/_new)
 ### [Fórum](https://github.com/marcelojr91/enturma/wiki/_new)
 ### [Avaliações](https://github.com/marcelojr91/enturma/wiki/_new)
-### Enquetes
+### [Enquetes](https://github.com/marcelojr91/enturma/wiki/_new)
