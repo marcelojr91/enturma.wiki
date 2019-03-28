@@ -7,8 +7,8 @@
 
 
 ## Menu principal (Reorganizado)
-* Diário de classe
-     *Diário de classe
+* [Diário de Classe](https://github.com/marcelojr91/enturma/wiki/Di%C3%A1rio-de-Classe)
+     * [Diário de classe](https://github.com/marcelojr91/enturma/wiki/Diario-de-classe)
      * [Aulas](https://github.com/marcelojr91/enturma/wiki/Aulas)
      * Disco Virtual
 * Interação
