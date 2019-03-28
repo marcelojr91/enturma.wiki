@@ -1,1 +1,1 @@
-Agrupador de página
+Submenu de agrupamento
