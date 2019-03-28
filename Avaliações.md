@@ -1,1 +1,1 @@
-Lista de Avaliações
+Ainda não há nenhum questionário criado.
