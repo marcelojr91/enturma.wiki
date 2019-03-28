@@ -1,3 +1,4 @@
+## Menu mais (antigo)
 * [Capa](https://github.com/marcelojr91/enturma/wiki/Capa)
 * [Comunicados](https://github.com/marcelojr91/enturma/wiki/Comunicados)
 * [Disco Virtual](https://github.com/marcelojr91/enturma/wiki/Disco-Virtual)
@@ -6,5 +7,19 @@
      * [Agendas](https://github.com/marcelojr91/enturma/wiki/Agendas)
      * [Contatos](https://github.com/marcelojr91/enturma/wiki/Contatos)
 * [Página e Blog](https://github.com/marcelojr91/enturma/wiki/Sub-menu-agrupador:-P%C3%A1gina-e-Blog)
+     * [Faq](https://github.com/marcelojr91/enturma/wiki/Faq)
+* [Configurar](https://github.com/marcelojr91/enturma/wiki/Configurar)
+
+## Menu mais (reorganizado)
+* [Comunicados](https://github.com/marcelojr91/enturma/wiki/Comunicados)
+* Capa
+     * [Capa](https://github.com/marcelojr91/enturma/wiki/Capa)
+     * [Disco Virtual](https://github.com/marcelojr91/enturma/wiki/Disco-Virtual)
+* Participantes
+     * [Participantes](https://github.com/marcelojr91/enturma/wiki/Participantes)
+     * [Organizador](https://github.com/marcelojr91/enturma/wiki/Sub-menu-agrupador:-Organizador)
+          * [Agendas](https://github.com/marcelojr91/enturma/wiki/Agendas)
+          * [Contatos](https://github.com/marcelojr91/enturma/wiki/Contatos)
+* [Página e Blog]
      * [Faq](https://github.com/marcelojr91/enturma/wiki/Faq)
 * [Configurar](https://github.com/marcelojr91/enturma/wiki/Configurar)
