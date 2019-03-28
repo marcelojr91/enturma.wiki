@@ -1,7 +1,7 @@
 ### [Plano de Ensino](https://github.com/marcelojr91/enturma/wiki/Planos)
 ### [Cronograma](https://github.com/marcelojr91/enturma/wiki/Cronogramas-Dispon%C3%ADveis)
 ### [Gerenciador de Aulas](https://github.com/marcelojr91/enturma/wiki/Gerenciador)
-### [Trabalhos / Atividades](https://github.com/marcelojr91/enturma/wiki/_new)
+### [Trabalhos / Atividades](https://github.com/marcelojr91/enturma/wiki/Trabalhos-Exebidos)
 ### [Fórum](https://github.com/marcelojr91/enturma/wiki/_new)
 ### [Avaliações](https://github.com/marcelojr91/enturma/wiki/Avalia%C3%A7%C3%B5es)
 ### [Enquetes](https://github.com/marcelojr91/enturma/wiki/Enquetes)
