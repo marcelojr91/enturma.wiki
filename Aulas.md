@@ -3,5 +3,5 @@
 ### [Gerenciador de Aulas](https://github.com/marcelojr91/enturma/wiki/Gerenciador)
 ### [Trabalhos / Atividades](https://github.com/marcelojr91/enturma/wiki/_new)
 ### [Fórum](https://github.com/marcelojr91/enturma/wiki/_new)
-### [Avaliações](https://github.com/marcelojr91/enturma/wiki/_new)
+### [Avaliações](https://github.com/marcelojr91/enturma/wiki/Avalia%C3%A7%C3%B5es)
 ### [Enquetes](https://github.com/marcelojr91/enturma/wiki/Enquetes)
