@@ -1,1 +1,1 @@
-[Controle do Rendimento Escolar]((https://github.com/marcelojr91/enturma/wiki/Controle-do-Rendimento-Escolar))
+[Controle do Rendimento Escolar](https://github.com/marcelojr91/enturma/wiki/Controle-do-Rendimento-Escolar)
