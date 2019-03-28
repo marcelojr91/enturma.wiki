@@ -1,1 +1,1 @@
-Encaminhamento para página de organizadores
+Submenu de agrupamento
