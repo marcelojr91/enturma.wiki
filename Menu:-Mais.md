@@ -1,4 +1,4 @@
-* [https://github.com/marcelojr91/enturma/wiki/Capa](Capa)
+* [Capa](https://github.com/marcelojr91/enturma/wiki/Capa)
 * [Comunicados](https://github.com/marcelojr91/enturma/wiki/Comunicados)
 * [Disco Virtual](https://github.com/marcelojr91/enturma/wiki/Disco-Virtual)
 * [Participantes](https://github.com/marcelojr91/enturma/wiki/Participantes)
