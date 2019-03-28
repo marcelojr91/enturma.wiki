@@ -1,0 +1,1 @@
+Encaminha para a página de Faq
