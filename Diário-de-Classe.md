@@ -1,4 +1,4 @@
-[Controle do Rendimento Escolar](https://github.com/marcelojr91/enturma/wiki/Controle-do-Rendimento-Escolar)
+[Diario de classe](https://github.com/marcelojr91/enturma/wiki/Diario-de-classe)
 
 [Ocorrências de Alunos](https://github.com/marcelojr91/enturma/wiki/Ocorr%C3%AAncias-de-Alunos)
 
