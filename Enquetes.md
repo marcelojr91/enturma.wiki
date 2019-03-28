@@ -1,1 +1,1 @@
-Enquetes Abordadas
+Ainda não há nenhuma enquete criada.
