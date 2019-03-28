@@ -1,4 +1,4 @@
-## Menu principal (antigo)
+## Menu principal (antigo)[Diário de Classe](https://github.com/marcelojr91/enturma/wiki/Di%C3%A1rio-de-Classe)
 * Diário de classe
 * [Aulas](https://github.com/marcelojr91/enturma/wiki/Aulas)
 * Interação
