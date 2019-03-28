@@ -1,5 +1,5 @@
 ### Plano de Ensino
-### Cronogramas
+### [Cronograma](Cronograma programado)
 ### Gerenciador de Aulas
 ### Trabalhos de Aulas
 ### Trabalhos / Atividades
